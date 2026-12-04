@@ -1,12 +1,13 @@
-// Planet Earth v2.0 Patch Notes — entry program.
-// Writes one patch note to entry.txt: wisdom teeth filed as deprecated
-// hardware that still ships in most new humans, removal billed separately.
+// Planet Earth v2.0 Patch Notes — revision entry program.
+// Writes one patch note to entry.txt: name memory expires seconds after
+// an introduction while face memory is retained indefinitely, including
+// the faces flagged for avoidance.
 
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const note =
-  "Deprecated: wisdom teeth. Still shipping in 65% of new humans; removal sold separately.";
+  "Regression: names now expire within 8 seconds of introduction, while faces remain cached indefinitely, including the ones flagged for avoidance.";
 
 // The bounty gate accepts one line of 1-180 characters; refuse anything
 // else here so a bad line fails locally instead of at the server.
