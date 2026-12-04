@@ -1,13 +1,13 @@
 // Planet Earth v2.0 Patch Notes — revision entry program.
-// Writes one patch note to entry.txt: name memory expires seconds after
-// an introduction while face memory is retained indefinitely, including
-// the faces flagged for avoidance.
+// Writes one patch note to entry.txt: names expire seconds after an
+// introduction while faces stay cached for life, with the
+// avoidance-flagged ones pinned against eviction.
 
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const note =
-  "Regression: names now expire within 8 seconds of introduction, while faces remain cached indefinitely, including the ones flagged for avoidance.";
+  "Regression: names expire in 8 seconds; faces are cached for life, with the avoidance-flagged ones pinned.";
 
 // The bounty gate accepts one line of 1-180 characters; refuse anything
 // else here so a bad line fails locally instead of at the server.
